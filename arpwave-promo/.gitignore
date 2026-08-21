@@ -1,0 +1,5 @@
+work/
+overlays/
+audio/
+__pycache__/
+*.pyc
